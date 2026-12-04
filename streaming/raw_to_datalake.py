@@ -16,7 +16,7 @@ from kafka import KafkaConsumer
 from dotenv import load_dotenv
 
 # Cargar variables de entorno
-load_dotenv()
+load_dotenv(override=True)
 
 # --- CONFIGURACIÓN EXTERNALIZADA ---
 KAFKA_BROKER = os.getenv("KAFKA_BROKER", "localhost:9092")

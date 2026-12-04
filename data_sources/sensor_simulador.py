@@ -19,7 +19,7 @@ from kafka import KafkaProducer
 import os
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(override=True)
 
 # --- CONFIGURACIÓN (Se moverá a .env en el Punto 6) ---
 KAFKA_BROKER = os.getenv("KAFKA_BROKER", "localhost:9092")

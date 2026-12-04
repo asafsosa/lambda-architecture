@@ -19,7 +19,7 @@ import os
 from dotenv import load_dotenv
 
 # Cargar variables de entorno del archivo .env
-load_dotenv()
+load_dotenv(override=True)
 
 app = FastAPI(
     title="Medical IoT - Lambda Query API",
